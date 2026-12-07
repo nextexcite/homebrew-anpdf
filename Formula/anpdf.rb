@@ -1,8 +1,8 @@
 class Anpdf < Formula
   desc "Local, contract-validated, agent-native PDF toolkit"
   homepage "https://github.com/nextexcite/anPDF"
-  url "https://github.com/nextexcite/anPDF/releases/download/v0.5.0/anpdf-0.5.0-macos-arm64.tar.gz"
-  sha256 "7e9f38935186b4a12ed13398fc0127a843d193b2c8542d1df36a5222476e817e"
+  url "https://github.com/nextexcite/anPDF/releases/download/v0.5.1/anpdf-0.5.1-macos-arm64.tar.gz"
+  sha256 "17cadbdc239551109cfe0770f9f1a08c1c79446b9a69057a2bd6d8532dae5edc"
   license "Apache-2.0"
 
   depends_on arch: :arm64
